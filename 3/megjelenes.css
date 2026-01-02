@@ -1,0 +1,126 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+figure img{
+    width: 100%;
+    height: auto;
+    border: lightgray solid 2px;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 0px;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: normal;
+}
+
+#karl picture img, #henry picture img{
+    width: 80%;
+    height: auto;
+    border: lightgray 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+h1{
+    color: #008768;
+    color: RGB(0,135,104);
+}
+nav{
+    background-color: #008768;
+}
+
+a{
+    color: #70C9B5;
+}
+
+nav ol{
+    list-style-type: none;
+}
+nav ol li{
+    display: inline;
+    padding-right: 20px;
+}
+nav{
+    padding: 20px;
+    grid-area: na;
+    display: block;
+}
+
+figure{
+    grid-area: fi;
+    margin: 0px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+
+}
+
+header{
+    grid-area: he;
+}
+
+footer{
+    grid-area: fo;
+    text-align: center;
+    color: #70C9B5;;
+}
+#bal{
+    grid-area: bt;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 5px;
+    
+}
+
+#fotartalom{
+    grid-area: k;
+    display: grid;
+    grid-template-areas: 
+    'bt bt fi'
+    ;
+}
+
+main{
+    width: 97%;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-areas: 
+    'he he he'
+    'na na na'
+    'k k k'
+    'fo fo fo'
+    ;
+}
+
+h1{
+    margin-left: 10px;
+}
+
+h2{
+    background-color: lightgrey;
+    color: #70C9B5;
+    font-weight: normal;
+    padding: 5px;
+    border: grey solid 1px;
+    border-radius: 5px 5px 0px 0px;
+    padding-left: 15px;
+}
+
+#karl2, #henry2{
+    padding: 10px;
+    border: grey solid 1px;
+    display: grid;
+    justify-items: center;
+}
+
+.szurke{
+    background-color: lightgray;
+    border: grey solid 1px;
+    border-radius: 0px 0px 5px 5px;
+}

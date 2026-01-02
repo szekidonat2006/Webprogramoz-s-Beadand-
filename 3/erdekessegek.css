@@ -1,0 +1,13 @@
+#bal{
+    display: block;
+}
+
+li{
+    list-style-position: inside;
+    text-align: justify;
+}
+
+ol{
+    padding-left: 15px;
+    padding-right: 15px;
+}

@@ -1,0 +1,45 @@
+#bal{
+    display: block;
+}
+/*
+#fotartalom{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}*/
+
+table{
+    width: 100%;
+    border-bottom: black 1px solid;
+}
+tr td{
+    border-bottom: gray 1px solid;
+}
+
+#elso1 th{
+    border-bottom: black 2px solid;
+    text-align: left;
+}
+
+a:hover{
+    color: yellow;
+}
+
+a:link{
+    color: green;
+}
+
+a:visited {
+    background-color: lightpink;
+}
+
+a:active{
+    background-color: antiquewhite;
+}
+
+table tr:nth-child(odd){
+    background-color: white;
+}
+
+table tr:nth-child(even){
+    background-color: lightgrey;
+}
